@@ -6,7 +6,7 @@ A complete machine learning project: binary classification of the `cardio` label
 
 ## Quick Demo
 
-- Live app: _add the Streamlit link here after deployment_
+- Live app: https://cardio-disease-prediction-abdelrhman.streamlit.app/
 - Run locally:
 
 ```bash
